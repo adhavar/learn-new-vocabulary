@@ -29,7 +29,7 @@ def vocab_words(language_selected, topic_selected):
     '''
 
     # Saves a list of models that can be used if a model doesn't work because of a server overload or a usage limits
-    models = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview", "gemma-3-27b-it"]
+    models = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview"]
 
     # Goes over each model in models, if the first or current model doesn't work
     for model in models:
@@ -74,7 +74,7 @@ def gemini_vocab(language_selected, topic_selected):
     vocabulary_list = []
 
     # Saves a list of models that can be used if a model doesn't work because of a server overload or usage limits
-    models = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview", "gemma-3-27b-it"]
+    models = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview"]
 
     # The for loop goes over each model in models, if the first or current model doesn't work
     for model in models:

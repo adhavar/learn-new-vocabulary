@@ -28,7 +28,7 @@ def question1_gemini(random_vocab):
     response_list = []
 
     # Saves a list of models that can be used if a model doesn't work because of a server overload or usage limits
-    models = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
+    models = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview"]
 
     # The for loop goes over each model in models, if the first or current model doesn't work
     for model in models:
@@ -83,7 +83,7 @@ def question2_gemini(random_vocab, language):
     response_list = []
 
     # Saves a list of models that can be used if a model doesn't work because of a server overload or usage limits
-    models = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
+    models = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview"]
 
     # The for loop goes over each model in models, if the first or current model doesn't work
     for model in models:
@@ -140,7 +140,7 @@ def question3_gemini(random_vocab, language):
     response_list = []
 
     # Saves a list of models that can be used if a model doesn't work because of a server overload or usage limits
-    models = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
+    models = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview"]
 
     # The for loop goes over each model in models, if the first or current model doesn't work
     for model in models:
@@ -196,7 +196,7 @@ def question4_gemini(random_vocab):
     response_list = []
 
     # Saves a list of models that can be used if a model doesn't work because of a server overload or usage limits
-    models = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
+    models = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview"]
 
     # The for loop goes over each model in models, if the first or current model doesn't work
     for model in models:
@@ -251,7 +251,7 @@ def question5_gemini(random_vocab):
     response_list = []
 
     # Saves a list of models that can be used if a model doesn't work because of a server overload or usage limits
-    models = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
+    models = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview"]
 
     # The for loop goes over each model in models, if the first or current model doesn't work
     for model in models:
