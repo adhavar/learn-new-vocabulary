@@ -3,6 +3,10 @@
 ## Project Objective
 This graphical user interface (GUI) is designed to help users learn new vocabulary in a language and topic of their choice by using the Gemini API to generate vocabulary words, translations, and example sentences, as well as a quiz to evaluate users' knowledge. The choices, vocabulary, and score from each session are saved in an SQLite database.
 
+## Recording
+https://github.com/user-attachments/assets/e29a4065-01dc-48d7-9411-d604f4f478aa
+
+
 ## Project structure
 ```
 learn-new-vocabulary
