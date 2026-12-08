@@ -26,7 +26,7 @@ def history_frame(frame):
     # Creates the label presentation and sets its properties
     title = ctk.CTkLabel(history, width = 50, height = 50, text = "History table", font = ("Chalkboard SE", 28), text_color = dark_blue, fg_color = dark_beige, 
                          justify = "left", anchor = "w") # justify and anchor ensure that the label stays on the left
-    title.grid(row = 0, column = 0, sticky = "w", padx = (40, 5)) # sticky sticks the title to the "west" (left)
+    title.grid(row = 0, column = 0, sticky = "w", padx = (40, 5), pady = 20) # sticky sticks the title to the "west" (left)
 
 
     # SQLite3
