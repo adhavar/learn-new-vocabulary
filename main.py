@@ -51,16 +51,16 @@ class Window:
         # Avoids self.menu to change its dimensions based on the dimensions of the widgets inside it
         self.menu.grid_propagate(False)
 
-        # Loads the languages_icon.png, assigning it to the variable languages_icon, it resizes its dimensions to 110px x 110px. And Image.Resampling.LANCZOS helps ensure a good quality
-        languages_icon = ImageTk.PhotoImage(Image.open("icons/languages_icon.png").resize((110, 110)), Image.Resampling.LANCZOS)
+        # Loads the languages_icon.png, assigning it to the variable languages_icon, and sets its size to 110px x 110px
+        languages_icon = ctk.CTkImage(light_image = Image.open("icons/languages_icon.png"), dark_image = Image.open("icons/languages_icon.png"), size = (110, 110))
 
         # Creates the languages_label, setting the place it will go in, its dimensions, the image it will contain and its background color
         languages_label = ctk.CTkLabel(self.menu, width = 50, height = 50, image = languages_icon, fg_color = dark_blue, text = "")
         # Specifies in what row and column to place the widget on, padx sets horizontal space next to the label and pady sets vertical space next to the label
         languages_label.grid(row = 0, column = 0, padx = 30, pady = 19)
 
-        # Loads the home_icon.png, assigning it to the variable home_icon, it resizes its dimensions to 25px x 25px. And Image.Resampling.LANCZOS helps ensure a good quality
-        home_icon = ImageTk.PhotoImage(Image.open("icons/home_icon.png").resize((25,25)), Image.Resampling.LANCZOS)
+        # Loads the home_icon.png, assigning it to the variable home_icon, and sets its size to 25px x 25px
+        home_icon = ctk.CTkImage(light_image = Image.open("icons/home_icon.png"), dark_image = Image.open("icons/home_icon.png"), size = (25, 25))
 
         # Creates home_button, setting the place it will go in, its dimensions, the text it will show, the font name and size, its background color, text color, hover color, and sets the text to be
         # on the left and center of the label. It also sets the command to lambda : self.username_display(), which tells Python to only run the method if the button is clicked.
@@ -72,8 +72,8 @@ class Window:
         # Specifies in what row and column to place the widget on, padx sets horizontal space next to the label and pady sets vertical space next to the label
         home_button.grid(row = 1, column = 0, padx = 25, pady = 18)
 
-        # Loads the history_icon.png, assigning it to the variable history_icon, it resizes its dimensions to 25px x 25px. And Image.Resampling.LANCZOS helps ensure a good quality
-        history_icon = ImageTk.PhotoImage(Image.open("icons/history_icon.png").resize((25,25)), Image.Resampling.LANCZOS)
+        # Loads the history_icon.png, assigning it to the variable history_icon, and sets its size to 25px x 25px
+        history_icon = ctk.CTkImage(light_image = Image.open("icons/history_icon.png"), dark_image = Image.open("icons/history_icon.png"), size = (25, 25))
 
         # Creates history_button, setting the place it will go in, its dimensions, the text it will show, the font name and size, its background color, text color, hover color, and sets the text to be
         # on the left and center of the label. It also sets the command to lambda : self.username_display(), which tells Python to only run the method if the button is clicked.
